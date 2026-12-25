@@ -4,13 +4,13 @@ An experimental CPU-first language-model research prototype from Renaex Intellig
 
 ## Source preview
 
-The public pre-release is [v0.1.1-source-preview](https://github.com/11xalidm/alaz-0.1-micro/releases/tag/v0.1.1-source-preview). Download the [source-only ZIP](https://github.com/11xalidm/alaz-0.1-micro/releases/download/v0.1.1-source-preview/alaz-0.1-micro-source-preview.zip) and its [SHA-256 sidecar](https://github.com/11xalidm/alaz-0.1-micro/releases/download/v0.1.1-source-preview/alaz-0.1-micro-source-preview.zip.sha256). To verify after downloading both files:
+The public pre-release is [v0.1.2-source-preview](https://github.com/11xalidm/alaz-0.1-micro/releases/tag/v0.1.2-source-preview). Download the [source-only ZIP](https://github.com/11xalidm/alaz-0.1-micro/releases/download/v0.1.2-source-preview/alaz-0.1-micro-source-preview.zip) and its [SHA-256 sidecar](https://github.com/11xalidm/alaz-0.1-micro/releases/download/v0.1.2-source-preview/alaz-0.1-micro-source-preview.zip.sha256). To verify after downloading both files:
 
 ```bash
 sha256sum -c alaz-0.1-micro-source-preview.zip.sha256
 ```
 
-The ZIP includes the source code, CPU training and evaluation scripts, configuration, tests, model card, and research reports. The 14 correctness tests pass from an extracted copy. The training corpus, tokenizer model files, and trained checkpoints are excluded.
+The ZIP includes the source code, CPU training and evaluation scripts, configuration, tests, model card, and research reports. It reports full validation results for all six checkpoints across two initialization seeds. The 14 correctness tests passed in the previous release validation. The training corpus, tokenizer model files, and trained checkpoints are excluded.
 
 ## Research status
 
